@@ -59,4 +59,5 @@ print(numar2_binar << 2)
 print(id(numar1_binar))
 
 
+e=7
 
